@@ -10,7 +10,7 @@ plugins {
 
 	// Core frameworks
 	// https://plugins.gradle.org/plugin/org.springframework.boot
-	id 'org.springframework.boot' version '4.1.2'
+	id 'org.springframework.boot' version '4.2.0'
 	// https://plugins.gradle.org/plugin/io.spring.dependency-management
 	id 'io.spring.dependency-management' version '1.1.7'
 
@@ -23,7 +23,7 @@ plugins {
 	// https://plugins.gradle.org/plugin/org.sonarqube
 	id 'org.sonarqube' version '7.6.0.18749'
 	// https://plugins.gradle.org/plugin/com.diffplug.spotless
-	id 'com.diffplug.spotless' version '8.11.0'
+	id 'com.diffplug.spotless' version '8.12.0'
 	// https://plugins.gradle.org/plugin/me.champeau.jmh
 	id 'me.champeau.jmh' version '0.7.4'
 }
@@ -58,7 +58,7 @@ configurations {
 dependencyManagement {
 	imports {
 		// https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-dependencies
-		mavenBom 'org.springframework.cloud:spring-cloud-dependencies:2025.1.4'
+		mavenBom 'org.springframework.cloud:spring-cloud-dependencies:2026.0.0'
 		// https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom
 		mavenBom 'org.testcontainers:testcontainers-bom:2.0.5'
 	}
